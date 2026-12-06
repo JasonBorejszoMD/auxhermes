@@ -1,2 +1,2 @@
-1abbaad516f0f1d679af6071389ff6543d747d1187ec388c49da51060ab30720  /srv/auxilium/projects/AuxHermes/bridge/hermes-bridge.ts
-7f8cedd9588bb851c1530910fb8dae6cce4a1d827f98b89e554d3f4557f15225  /srv/auxilium/projects/AuxHermes/bridge/hermes-delegate.ts
+1abbaad516f0f1d679af6071389ff6543d747d1187ec388c49da51060ab30720  bridge/fluebridge.ts
+3f728412d935dbc372a5334e8b50f2e2af02d7d87e9d159f2f0abd0ecbc813c9  bridge/hermes-delegate.ts
