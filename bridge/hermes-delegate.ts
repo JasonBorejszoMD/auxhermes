@@ -1,7 +1,7 @@
 'use agent';
 import { useModel, useTool } from '@flue/runtime';
 import * as v from 'valibot';
-import { HermesBridge } from '../hermes-bridge.js';
+import { HermesBridge } from './fluebridge.js';
 
 /**
  * Long-horizon delegation: hands a task to the Hermes gateway bridge and

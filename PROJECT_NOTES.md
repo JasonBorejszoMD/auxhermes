@@ -4,8 +4,11 @@ Inbox and structure notes for the Hermes project. Not authority. Rule: AuxMemory
 
 ## Structure
 
-- `bridge/` — the Hermes gateway bridge (`hermes-bridge.ts`, `hermes-delegate.ts`):
+- `bridge/` — FlueBridge (`fluebridge.ts`, `hermes-delegate.ts`): the Hermes gateway bridge.
   drives the long-horizon Hermes agent over the TUI gateway JSON-RPC/WebSocket protocol.
+  This bridge is our own development (built in the SATOR sessions), not vendor code -
+  it is the long-horizon counterpart to PiBridge, which is the short-horizon bridge.
+  Both bridges are current and kept; unlike the Pi sidecar, nothing here is retired.
 
 ## Provenance
 
