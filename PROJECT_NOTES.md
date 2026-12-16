@@ -18,5 +18,7 @@ until the AuxAgent repo is cleaned in a later pass.
 
 ## Open items
 
+- [ ] UPSTREAM: the currently available stable Hermes installer does not support the gateway/bridging surface our bridge needs (we run a patched tree, patch captured in AuxFlue/bridge/hermes/patches/). Worth raising with the Hermes maintainers so the stable release carries it. Owner reports upstream - agents do not post to external communities autonomously.
+
 - [ ] Decide whether bridge/ gets its own git repo or joins a shared Hermes repo.
 - [ ] Remove the originals from AuxAgent/flue-harness once this copy is accepted.
