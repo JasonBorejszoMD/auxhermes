@@ -10,6 +10,14 @@ The Hermes orchestration project: long-horizon agent integration.
 - `bridge/` - FlueBridge, the Hermes->Flue bridge: gateway bridge (JSON-RPC
   over WebSocket) and the delegate tool.
 
+## Requirements
+
+- Hermes with the TUI gateway surface enabled. The current stable Hermes
+  release does not yet expose the bridging surface this bridge needs - we run a
+  patched tree, and the patch is captured in
+  `AuxFlue/bridge/hermes/patches/hermes-web-server-gateway.patch`.
+- Node >= 22 (WebSocket supplied by the runtime).
+
 All orchestration testing and model testing was done via KoboldCpp, with the added
 OpenCode GO provider and KoboldCpp's built-in engine used to load the offline
 models.
