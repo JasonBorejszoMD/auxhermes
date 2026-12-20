@@ -5,10 +5,21 @@
 
 # AuxHermes
 
-The Hermes orchestration project: long-horizon agent integration.
+**The Hermes side of the AuxFlue agent fabric.** AuxFlue is the harness that
+creates isolated sandboxes and runs Pi and Hermes agent sessions inside them;
+AuxHermes is the Hermes integration that ships in its own repository - the
+gateway bridge in the opposite direction, from Hermes into Flue.
 
-- `bridge/` - FlueBridge, the Hermes->Flue bridge: gateway bridge (JSON-RPC
-  over WebSocket) and the delegate tool.
+> Part of the AuxFlue family - see [AuxFlue](https://github.com/JasonBorejszoMD/auxflue)
+> for the framework itself, its sandbox isolation, authority model and
+> qualification suites.
+
+## What is in here
+
+- `bridge/` - the Hermes -> Flue gateway bridge:
+  - `fluebridge.ts` - JSON-RPC over WebSocket to the Hermes TUI gateway.
+  - `hermes-delegate.ts` - the Flue tool that delegates work to Hermes.
+  - `SHA256SUMS` - integrity hashes of the bridge files.
 
 ## Requirements
 
@@ -18,10 +29,20 @@ The Hermes orchestration project: long-horizon agent integration.
   `AuxFlue/bridge/hermes/patches/hermes-web-server-gateway.patch`.
 - Node >= 22 (WebSocket supplied by the runtime).
 
-All orchestration testing and model testing was done via KoboldCpp, with the added
+## Where this fits
+
+```text
+AuxFlue  - the harness: sandboxes, bridges, authority, qualification
+  ├── AuxPi     - Pi side:     FlueBridge evidence recorder
+  └── AuxHermes - Hermes side: gateway bridge and delegate tool   (this repository)
+```
+
+- [AuxFlue](https://github.com/JasonBorejszoMD/auxflue) - the framework.
+- [AuxPi](https://github.com/JasonBorejszoMD/auxpi) - the Pi side.
+
+All orchestration and model testing was done via KoboldCpp, with the added
 OpenCode GO provider and KoboldCpp's built-in engine used to load the offline
-models.
-Vision testing was not included; vision-based tests will be added soon.
+models. Vision testing was not included; vision-based tests will be added soon.
 
 ## Built with SubQ Savant
 
